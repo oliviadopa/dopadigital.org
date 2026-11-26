@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>dopa — Move First. Scroll Second.</title>
-    <meta name="description" content="dopa helps you start each day with movement. Your favourite apps unlock after your morning walk. A better daily rhythm, built around you.">
+    <title>dopa - Move First. Scroll Second.</title>
+    <meta name="description" content="dopa helps you start and continue each day with movement. Your favourite apps unlock after your step goal is hit. A better daily rhythm, built around you.">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%236B8F71'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,system-ui,sans-serif' font-weight='700' font-size='20' fill='white'>d</text></svg>">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%238BA888'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,system-ui,sans-serif' font-weight='700' font-size='20' fill='white'>d</text></svg>">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="dopa — Move First. Scroll Second.">
-    <meta property="og:description" content="Your favourite apps unlock after your morning walk. A better daily rhythm, built around you.">
+    <meta property="og:title" content="dopa - Move First. Scroll Second.">
+    <meta property="og:description" content="Your favourite apps unlock after your step goal is hit. A better daily rhythm, built around you.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://dopadigital.org">
     <meta property="og:image" content="https://dopadigital.org/og-image.png">
@@ -20,8 +20,8 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="dopa — Move First. Scroll Second.">
-    <meta name="twitter:description" content="Your favourite apps unlock after your morning walk. A better daily rhythm, built around you.">
+    <meta name="twitter:title" content="dopa - Move First. Scroll Second.">
+    <meta name="twitter:description" content="Your favourite apps unlock after your step goal is hit. A better daily rhythm, built around you.">
     <meta name="twitter:image" content="https://dopadigital.org/og-image.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,12 +35,12 @@
         }
 
         :root {
-            --sage: #6B8F71;
-            --sage-deep: #4A7050;
-            --sage-light: rgba(107, 143, 113, 0.08);
-            --cream: #FAF9F6;
-            --soft-black: #2C2C2C;
-            --warm-gray: #8A8A8A;
+            --sage: #8BA888;
+            --sage-deep: #8BA888;
+            --sage-light: rgba(139, 168, 136, 0.14);
+            --cream: #FAF7F2;
+            --soft-black: #2C2825;
+            --warm-gray: #9B9490;
             --light-gray: #F0EFEC;
         }
 
@@ -193,7 +193,7 @@
 
         .btn-primary:hover {
             transform: translateY(-1px);
-            box-shadow: 0 6px 24px rgba(107, 143, 113, 0.25);
+            box-shadow: 0 6px 24px rgba(139, 168, 136, 0.35);
         }
 
         .form-success {
@@ -534,7 +534,7 @@
             Coming Soon to iOS
         </div>
         <h1>Move first.<br><em>Scroll second.</em></h1>
-        <p>Your favourite apps unlock after you have hit your daily step goal. dopa helps you build a better daily rhythm, starting with movement. No punishment, simply earning your scroll.</p>
+        <p>Your favourite apps unlock after you have hit your daily step goal. dopa helps you build a better daily rhythm, starting with movement. No guilt, just a simple trade. Bringing balance back into everyday living.</p>
 
         <form class="email-form" id="waitlistForm" onsubmit="handleSubmit(event)">
             <input type="email" name="email" placeholder="Enter your email" required>
@@ -542,7 +542,7 @@
         </form>
         <div class="form-success" id="formSuccess">
             <p>You're on the list.</p>
-            <span>We'll let you know of important updates and when dopa is ready for you.</span>
+            <span>We'll email you when dopa is ready.</span>
         </div>
 
 
@@ -563,14 +563,14 @@
                     <svg viewBox="0 0 24 24"><path d="M12 2a5 5 0 0 1 5 5v4H7V7a5 5 0 0 1 5-5Z"/><rect x="3" y="11" width="18" height="11" rx="2"/></svg>
                 </div>
                 <h3>Powered by Screen Time</h3>
-                <p>dopa works with Apple's Screen Time API to gently hold your apps until you're ready. You choose which apps. You set the pace.</p>
+                <p>dopa works with Apple's Screen Time API to hold your apps until you've hit your goal. You choose which apps. You set the pace.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon">
                     <svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
                 </div>
                 <h3>Your Walk, Your Key</h3>
-                <p>A morning walk, a lunchtime stroll, whatever suits your day. Hit your step goal and everything unlocks — automatically.</p>
+                <p>A morning walk, a lunchtime stroll, whatever suits your day. Hit your step goal and everything unlocks - automatically.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon">
@@ -595,7 +595,7 @@
             <div class="step">
                 <div class="step-number">1</div>
                 <h3>Pick your apps</h3>
-                <p>Select which apps you'd like dopa to manage. Your social feeds, entertainment — whatever feels right.</p>
+                <p>Select which apps you'd like dopa to manage. Your social feeds, entertainment - whatever feels right.</p>
             </div>
             <div class="step">
                 <div class="step-number">2</div>
@@ -649,16 +649,18 @@
             btn.disabled = true;
             btn.textContent = 'Joining...';
 
-            fetch('https://script.google.com/macros/s/AKfycbzaKB0jqUt1zjxJmqcaeLhaxmTDzCCg7qPHHEEVXW3VvVoShPOmYSZ3E8hJQIsgWucCfw/exec?email=' + encodeURIComponent(email), {
-                method: 'GET',
-                redirect: 'follow'
+            fetch('https://script.google.com/macros/s/AKfycbzaKB0jqUt1zjxJmqcaeLhaxmTDzCCg7qPHHEEVXW3VvVoShPOmYSZ3E8hJQIsgWucCfw/exec', {
+                // The address travels in the body of the request, not in the
+                // web address, so it does not end up in address logs.
+                method: 'POST',
+                mode: 'no-cors',
+                body: new URLSearchParams({ email: email })
             })
             .then(function() {
                 form.style.display = 'none';
                 success.style.display = 'block';
             })
             .catch(function() {
-                // Still show success — the request likely went through
                 form.style.display = 'none';
                 success.style.display = 'block';
             });
