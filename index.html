@@ -133,7 +133,7 @@
   .moment { flex: 1; background: var(--paper); border-radius: 18px; padding: 8px 8px 12px; box-shadow: 0 10px 24px rgba(31,27,46,.08); transition: transform .3s ease; }
   .moment:nth-child(1) { transform: rotate(-3deg); } .moment:nth-child(3) { transform: rotate(3deg); }
   .card:hover .moment { transform: rotate(0); }
-  .photo { aspect-ratio: 4/5; width: 100%; height: auto; border-radius: 12px; display: block; }
+  .photo { aspect-ratio: 4/5; width: 100%; height: auto; border-radius: 12px; display: block; object-fit: cover; }
   .moment b { display: block; font-size: 13px; margin: 9px 4px 0; } .moment small { display: block; font-size: 11px; color: var(--ink-soft); margin: 0 4px; }
   .streak-num { font-family: var(--display); font-weight: 800; font-size: 96px; letter-spacing: -0.04em; line-height: 1; color: var(--sage-light); margin: 6px 0 2px; }
   .dots { display: grid; grid-template-columns: repeat(7, 1fr); gap: 7px; margin: 18px 0 22px; max-width: 220px; }
@@ -291,9 +291,9 @@
         <h3>Moments Wall</h3>
         <p>Share photos from your walks, see what your friends moved for, and join a community that celebrates getting outside.</p>
         <div class="moments">
-          <div class="moment"><svg class="photo" viewBox="0 0 80 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="80" height="100" fill="#CFE3EE"/><circle cx="56" cy="30" r="9" fill="#FDF3D6"/><path d="M0 62 Q20 44 42 58 T80 50 V100 H0Z" fill="#B5C4B1"/><path d="M0 78 Q24 62 46 74 T80 70 V100 H0Z" fill="#8BA888"/><path d="M34 100 Q40 84 37 74" fill="none" stroke="#FAF7F2" stroke-width="2.4" stroke-linecap="round" opacity=".8"/></svg><b>Morning loop</b><small>9,214 steps</small></div>
-          <div class="moment"><svg class="photo" viewBox="0 0 80 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="80" height="100" fill="#F6DCC3"/><circle cx="56" cy="30" r="9" fill="#FBEBC8"/><path d="M0 62 Q20 44 42 58 T80 50 V100 H0Z" fill="#C9C7A0"/><path d="M0 78 Q24 62 46 74 T80 70 V100 H0Z" fill="#9DAE84"/><path d="M34 100 Q40 84 37 74" fill="none" stroke="#FAF7F2" stroke-width="2.4" stroke-linecap="round" opacity=".8"/></svg><b>Lunch stroll</b><small>10,480 steps</small></div>
-          <div class="moment"><svg class="photo" viewBox="0 0 80 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="80" height="100" fill="#D9D2EC"/><circle cx="56" cy="30" r="9" fill="#F6D5DC"/><path d="M0 62 Q20 44 42 58 T80 50 V100 H0Z" fill="#9FB3A6"/><path d="M0 78 Q24 62 46 74 T80 70 V100 H0Z" fill="#6F8F86"/><path d="M34 100 Q40 84 37 74" fill="none" stroke="#FAF7F2" stroke-width="2.4" stroke-linecap="round" opacity=".8"/></svg><b>Sunset walk</b><small>12,037 steps</small></div>
+          <div class="moment"><img class="photo" src="moments/walk-field.jpg" alt="Friends walking across a misty green field" width="640" height="800" loading="lazy"><b>Sunday walk</b><small>9,214 steps</small></div>
+          <div class="moment"><img class="photo" src="moments/walk-city.jpg" alt="A steep city street between tall buildings" width="640" height="800" loading="lazy"><b>City stroll</b><small>10,480 steps</small></div>
+          <div class="moment"><img class="photo" src="moments/walk-sunset.jpg" alt="Palm trees against an orange sunset" width="640" height="800" loading="lazy"><b>Sunset walk</b><small>12,037 steps</small></div>
         </div>
       </div>
       <div class="card c-streak reveal">
