@@ -61,7 +61,6 @@
   .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; padding: 36px 0 90px; position: relative; }
   .hero h1 { font-size: clamp(54px, 8.4vw, 108px); margin: 18px 0 24px; }
   .hero h1 span { color: var(--sage); display: block; }
-  .hero p.tagline { font-family: var(--display); font-weight: 700; font-size: 24px; letter-spacing: -0.02em; margin: -8px 0 14px; }
   .hero p.lead { font-size: 19px; color: var(--ink-soft); max-width: 480px; margin-bottom: 30px; }
   .pill { display: inline-flex; align-items: center; gap: 8px; background: var(--sage-wash); color: #5E7C5B; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 999px; }
   .pill i { width: 8px; height: 8px; border-radius: 50%; background: var(--sage); animation: pulse 2s infinite; }
@@ -202,7 +201,6 @@
     <div>
       <span class="pill"><i></i>Coming soon to iOS</span>
       <h1>Earn your<span>scroll.</span></h1>
-      <p class="tagline">Move first. Scroll second.</p>
       <p class="lead">Your favourite apps unlock after you have hit your daily step goal. No guilt, just a simple trade.</p>
       <form class="signup" onsubmit="handleSubmit(event)">
         <input type="email" name="email" placeholder="Enter your email" aria-label="Email address" required>
@@ -329,7 +327,7 @@
 
 <div class="wrap">
   <section class="cta reveal" id="join">
-    <h2>Move first. Scroll second.</h2>
+    <h2>Earn your scroll.</h2>
     <p>Be first to know when dopa lands on the App Store.</p>
     <form class="signup" onsubmit="handleSubmit(event)">
       <input type="email" name="email" placeholder="Enter your email" aria-label="Email address" required>
