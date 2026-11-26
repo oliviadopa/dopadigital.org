@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>dopa - Move First. Scroll Second.</title>
+    <title>dopa - Earn your scroll.</title>
     <meta name="description" content="dopa helps you start and continue each day with movement. Your favourite apps unlock after your step goal is hit. A better daily rhythm, built around you.">
 
     <!-- Favicon -->
@@ -12,7 +12,7 @@
     <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="dopa - Move First. Scroll Second.">
+    <meta property="og:title" content="dopa - Earn your scroll.">
     <meta property="og:description" content="Your favourite apps unlock after your step goal is hit. A better daily rhythm, built around you.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://dopadigital.org">
@@ -22,7 +22,7 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="dopa - Move First. Scroll Second.">
+    <meta name="twitter:title" content="dopa - Earn your scroll.">
     <meta name="twitter:description" content="Your favourite apps unlock after your step goal is hit. A better daily rhythm, built around you.">
     <meta name="twitter:image" content="https://dopadigital.org/og-image.png">
 
@@ -61,6 +61,7 @@
   .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; padding: 36px 0 90px; position: relative; }
   .hero h1 { font-size: clamp(54px, 8.4vw, 108px); margin: 18px 0 24px; }
   .hero h1 span { color: var(--sage); display: block; }
+  .hero p.tagline { font-family: var(--display); font-weight: 700; font-size: 24px; letter-spacing: -0.02em; margin: -8px 0 14px; }
   .hero p.lead { font-size: 19px; color: var(--ink-soft); max-width: 480px; margin-bottom: 30px; }
   .pill { display: inline-flex; align-items: center; gap: 8px; background: var(--sage-wash); color: #5E7C5B; font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 999px; }
   .pill i { width: 8px; height: 8px; border-radius: 50%; background: var(--sage); animation: pulse 2s infinite; }
@@ -92,12 +93,6 @@
   .unlocked .fade { opacity: 1; }
   .pop { transform-box: fill-box; transform-origin: center; transform: scale(.6); opacity: 0; transition: transform .5s cubic-bezier(.3,1.5,.5,1), opacity .4s ease; }
   .unlocked .pop { transform: scale(1); opacity: 1; }
-
-  /* Ticker */
-  .ticker { background: var(--sage); color: #fff; overflow: hidden; white-space: nowrap; padding: 16px 0; font-family: var(--display); font-weight: 700; font-size: 20px; letter-spacing: -0.01em; }
-  .ticker div { display: inline-block; animation: slide 28s linear infinite; }
-  .ticker span { margin: 0 22px; } .ticker span.dot { opacity: .55; margin: 0; }
-  @keyframes slide { to { transform: translateX(-50%); } }
 
   /* The trade */
   .trade { background: var(--navy); color: var(--cream); padding: 110px 0; }
@@ -184,7 +179,7 @@
     .blob.b { display: none; }
   }
   @media (prefers-reduced-motion: reduce) {
-    .phone, .ticker div, .pill i { animation: none; }
+    .phone, .pill i { animation: none; }
     .reveal { opacity: 1; transform: none; transition: none; }
   }
 </style>
@@ -206,7 +201,8 @@
     <div class="blob a"></div><div class="blob b"></div>
     <div>
       <span class="pill"><i></i>Coming soon to iOS</span>
-      <h1>Move first.<span>Scroll second.</span></h1>
+      <h1>Earn your<span>scroll.</span></h1>
+      <p class="tagline">Move first. Scroll second.</p>
       <p class="lead">Your favourite apps unlock after you have hit your daily step goal. No guilt, just a simple trade.</p>
       <form class="signup" onsubmit="handleSubmit(event)">
         <input type="email" name="email" placeholder="Enter your email" aria-label="Email address" required>
@@ -249,11 +245,6 @@
     </div>
   </header>
 </div>
-
-<div class="ticker" aria-hidden="true"><div>
-  <span>Earn your scroll</span><span class="dot">●</span><span>Move first</span><span class="dot">●</span><span>Scroll second</span><span class="dot">●</span><span>No guilt, just a simple trade</span><span class="dot">●</span><span>Earn your scroll</span><span class="dot">●</span><span>Move first</span><span class="dot">●</span><span>Scroll second</span><span class="dot">●</span><span>No guilt, just a simple trade</span><span class="dot">●</span>
-  <span>Earn your scroll</span><span class="dot">●</span><span>Move first</span><span class="dot">●</span><span>Scroll second</span><span class="dot">●</span><span>No guilt, just a simple trade</span><span class="dot">●</span><span>Earn your scroll</span><span class="dot">●</span><span>Move first</span><span class="dot">●</span><span>Scroll second</span><span class="dot">●</span><span>No guilt, just a simple trade</span><span class="dot">●</span>
-</div></div>
 
 <section class="trade">
   <div class="wrap">
@@ -338,7 +329,7 @@
 
 <div class="wrap">
   <section class="cta reveal" id="join">
-    <h2>Earn your scroll.</h2>
+    <h2>Move first. Scroll second.</h2>
     <p>Be first to know when dopa lands on the App Store.</p>
     <form class="signup" onsubmit="handleSubmit(event)">
       <input type="email" name="email" placeholder="Enter your email" aria-label="Email address" required>
